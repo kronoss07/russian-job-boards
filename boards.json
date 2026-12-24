@@ -1,0 +1,1130 @@
+[
+  {
+    "name": "hh.ru",
+    "category": "Общие",
+    "focus": "Поиск специалистов по профессии и опыту",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/hh-ru/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "SuperJob",
+    "category": "Общие",
+    "focus": "Подбор сотрудников в штат",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/superjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Работа.ру",
+    "category": "Общие",
+    "focus": "Вакансии рядом с домом и сменная работа",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/rabota-ru/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Зарплата.ру",
+    "category": "Общие",
+    "focus": "Поиск работы по городу и доходу",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/zarplata-ru/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Юла",
+    "category": "Объявления",
+    "focus": "Местные объявления о работе",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/youla/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Карьерист.ру",
+    "category": "Общие",
+    "focus": "Найм специалистов и руководителей",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/careerist-ru/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Авито Работа",
+    "category": "Объявления",
+    "focus": "Поиск сотрудников по городам и районам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/avito/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Telegram",
+    "category": "Социальные сети",
+    "focus": "Публикации в тематических и городских каналах",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/telegram/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "ВКонтакте",
+    "category": "Социальные сети",
+    "focus": "Поиск сотрудников в сообществах ВКонтакте",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/vk/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "ГородРабот.ру",
+    "category": "Поиск вакансий",
+    "focus": "Поиск по профессиям и городам России",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/gorodrabot/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "ДомКадров.ру",
+    "category": "Общие",
+    "focus": "Вакансии и резюме по специальностям",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/domkadrov/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Finder.work",
+    "category": "Поиск вакансий",
+    "focus": "Объявления работодателей и подборки по регионам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/finder-work/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Remote-job.ru",
+    "category": "Удалённая работа",
+    "focus": "Дистанционная работа и проектные задачи",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/remote-job/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "AdsFactory.ru",
+    "category": "Объявления",
+    "focus": "Раздел «Работа» на Фабрике объявлений",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/adsfactory/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Careerjet.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск работы и публикация для компаний",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/careerjet/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "DomesticStaff.ru",
+    "category": "Домашний персонал",
+    "focus": "Няни, помощники по дому и персонал для семьи",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/domesticstaff/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Doski.ru",
+    "category": "Объявления",
+    "focus": "Поиск персонала через городские объявления",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/doski/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "GdeJob.com",
+    "category": "Поиск вакансий",
+    "focus": "Вакансии по регионам и сферам занятости",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/gdejob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Grubber.ru",
+    "category": "Поиск вакансий",
+    "focus": "Сбор предложений о работе из разных источников",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/grubber/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobCareer.ru",
+    "category": "Общие",
+    "focus": "Размещение вакансий по городам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobcareer/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobFilter.ru",
+    "category": "Поиск вакансий",
+    "focus": "Выбор работы по условиям и специальности",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobfilter/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobRabota.ru",
+    "category": "Общие",
+    "focus": "Вакансии от работодателей",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobrabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobVK.com",
+    "category": "Поиск вакансий",
+    "focus": "Поиск работы в России и за рубежом",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobvk/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "MJobs.ru",
+    "category": "Общие",
+    "focus": "Поиск сотрудников и регистрация работодателя",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/mjobs/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "NajtiRaboty.ru",
+    "category": "Общие",
+    "focus": "Вакансии по профессиям и населённым пунктам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/najtiraboty/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rabota1000.ru",
+    "category": "Поиск вакансий",
+    "focus": "Подборки вакансий по России",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/rabota1000/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "RabotaJob.ru",
+    "category": "Общие",
+    "focus": "Объявления о найме в разных городах",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/rabotajob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "SpisokRabot.ru",
+    "category": "Поиск вакансий",
+    "focus": "Региональные списки вакансий",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/spisokrabot/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Wiweb.ru",
+    "category": "Объявления",
+    "focus": "Местные вакансии и резюме",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/wiweb/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Работа России",
+    "category": "Службы занятости",
+    "focus": "Общероссийская база вакансий",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/trudvsem/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Terdo.ru",
+    "category": "Объявления",
+    "focus": "Объявления о работе по отраслям",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/terdo/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Моя работа",
+    "category": "Службы занятости",
+    "focus": "Московский центр занятости населения",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/moya-rabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "BlackboardJob.com",
+    "category": "Поиск вакансий",
+    "focus": "Международный поиск с разделом России",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/blackboardjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Job-Work-Job.com",
+    "category": "Поиск вакансий",
+    "focus": "Каталог вакансий по профессиям",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/job-work-job/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobWorldJob.com",
+    "category": "Поиск вакансий",
+    "focus": "Поиск работы по названию профессии",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobworldjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Городские вакансии",
+    "category": "Общие",
+    "focus": "Поиск работы и сотрудников по городам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/gorvakansii/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "RuDos.su",
+    "category": "Объявления",
+    "focus": "Объявления о работе в России",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/rudos/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "UniBO.su",
+    "category": "Объявления",
+    "focus": "Поиск сотрудников через объявления",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/unibo/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "RuZvon.ru",
+    "category": "Объявления",
+    "focus": "Локальный подбор сотрудников через объявления",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/ruzvon-ru/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "RuZvon.su",
+    "category": "Объявления",
+    "focus": "Объявления о найме по населённым пунктам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/ruzvon-su/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "MMC.help",
+    "category": "Общие",
+    "focus": "Поиск сотрудников на открытые позиции",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/mmc-help/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Otclick.app",
+    "category": "Общие",
+    "focus": "Вакансии и отклики кандидатов",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/otclick/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Google for Jobs",
+    "category": "Поиск вакансий",
+    "focus": "Показ вакансий в поиске Google",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/google-jobs/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Рамблер Работа",
+    "category": "Поиск вакансий",
+    "focus": "Поиск объявлений по профессии и городу",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/rambler/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rabota-iPoisk.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск предложений по названию должности",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/rabota-ipoisk/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Premium-Job.ru",
+    "category": "Поиск вакансий",
+    "focus": "Подбор предложений по условиям работы",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/premium-job/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "U-Job.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск работы в разных сферах занятости",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/u-job/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Jobrapido",
+    "category": "Поиск вакансий",
+    "focus": "Международный поиск предложений о работе",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobrapido/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobRun.ru",
+    "category": "Поиск вакансий",
+    "focus": "Подбор вакансий в регионе соискателя",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobrun/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Jobers",
+    "category": "Общие",
+    "focus": "Публикация на нескольких сайтах из одного кабинета",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/jobers/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "1000dosok.su",
+    "category": "Объявления",
+    "focus": "Поиск работников через доску объявлений",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/1000dosok-su/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "1000dosok.info",
+    "category": "Объявления",
+    "focus": "Предложения работы для местной аудитории",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/1000dosok-info/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Joobix.ru",
+    "category": "Поиск вакансий",
+    "focus": "Подбор вакансий по специальности",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/joobix/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Mitula.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск работы через агрегатор объявлений",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/mitula/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "BestTrud.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск предложений о трудоустройстве",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/besttrud/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Новосёл",
+    "category": "Объявления",
+    "focus": "Объявления о найме с привязкой к городу",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/novosel/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Job-Hab.ru",
+    "category": "Поиск вакансий",
+    "focus": "Региональный поиск сотрудников",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/job-hab/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "PiterProdam.ru",
+    "category": "Поиск вакансий",
+    "focus": "Предложения о работе в Санкт-Петербурге",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/piterprodam/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Срочная смена",
+    "category": "Отрасли",
+    "focus": "Поиск исполнителей на смену",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/srochnaya-smena/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "N555.su",
+    "category": "Объявления",
+    "focus": "Объявления о постоянной работе и подработке",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/n555/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "TorgTut.su",
+    "category": "Объявления",
+    "focus": "Вакансии в местных объявлениях",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/torgtut/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "TorgVsem.ru",
+    "category": "Объявления",
+    "focus": "Поиск сотрудников на доске объявлений",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/torgvsem/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "TopDoska.ru",
+    "category": "Объявления",
+    "focus": "Предложения о найме по городам",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/topdoska/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Napiki.ru",
+    "category": "Объявления",
+    "focus": "Местные объявления для соискателей",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/napiki/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "KupRu.ru",
+    "category": "Объявления",
+    "focus": "Подбор работников через объявления",
+    "label": "В тарифах Jobers",
+    "source": "https://jobers.ru/ploshchadki/kupru/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Факультетус",
+    "category": "Начало карьеры",
+    "focus": "Студенты, выпускники и карьерные центры",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/facultetus/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Gde.ru",
+    "category": "Объявления",
+    "focus": "Вакансии на доске местных объявлений",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/gde/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobLab.ru",
+    "category": "Общие",
+    "focus": "Вакансии и резюме для прямого подбора",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/joblab/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Miltor.ru",
+    "category": "Объявления",
+    "focus": "Раздел «Работа и образование»",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/miltor/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "MSKJob.ru",
+    "category": "Регионы",
+    "focus": "Вакансии в Москве",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/mskjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Trudko.ru",
+    "category": "Регионы",
+    "focus": "Найм в Москве и Московской области",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/trudko/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "24Krasnodar.ru",
+    "category": "Регионы",
+    "focus": "Работа в Краснодаре и Краснодарском крае",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/24krasnodar/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "29rabota.ru",
+    "category": "Регионы",
+    "focus": "Работа в Архангельске",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/29rabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "59rabota.ru",
+    "category": "Регионы",
+    "focus": "Вакансии Перми",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/59rabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "63rabota.ru",
+    "category": "Регионы",
+    "focus": "Поиск сотрудников в Самаре",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/63rabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Au.ru",
+    "category": "Объявления",
+    "focus": "Местные предложения в разделе работы",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/au/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "AviaCareer.com",
+    "category": "Отрасли",
+    "focus": "Авиационный персонал",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/aviacareer/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "BazarPNZ.ru",
+    "category": "Регионы",
+    "focus": "Работа в Пензе",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/bazarpnz/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "БУДУ",
+    "category": "Начало карьеры",
+    "focus": "Вакансии и старт карьеры",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/budu/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "КлассИнформ",
+    "category": "Службы занятости",
+    "focus": "Справочная база вакансий по России",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/classinform/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Dream Job",
+    "category": "Общие",
+    "focus": "Вакансии и отзывы о работодателях",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/dreamjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Esalle.ru",
+    "category": "Объявления",
+    "focus": "Объявления о работе на Silbian",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/esalle/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "FarPost.ru",
+    "category": "Объявления",
+    "focus": "Региональные объявления о найме",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/farpost/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Fresh-job.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск работы через «Работа Труд»",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/fresh-job/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "FutureToday",
+    "category": "Начало карьеры",
+    "focus": "Программы стажировок и найм выпускников",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/fut/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Рабочие места",
+    "category": "Регионы",
+    "focus": "Поиск сотрудников в Кирове",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/gazeta-rm/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "GdeRabota.ru",
+    "category": "Общие",
+    "focus": "Поиск сотрудников в российских городах",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/gderabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "GeekJob.ru",
+    "category": "IT и digital",
+    "focus": "Разработчики и специалисты цифровых профессий",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/geekjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Get-Works.ru",
+    "category": "Поиск вакансий",
+    "focus": "Вакансии по городам и направлениям",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/get-works/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Gorjob.ru",
+    "category": "Общие",
+    "focus": "Поиск работников в городе",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/gorjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "HR18.ru",
+    "category": "Регионы",
+    "focus": "Ижевск и города Удмуртии",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/hr18/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "ИР-Центр",
+    "category": "Службы занятости",
+    "focus": "Справочник вакансий центров занятости",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/ir-center/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Job-63.ru",
+    "category": "Регионы",
+    "focus": "Предложения прямых работодателей Самары",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/job-63/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobinMoscow.ru",
+    "category": "Регионы",
+    "focus": "Работа и подбор персонала в Москве",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/jobinmoscow/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Joobsi.com",
+    "category": "Поиск вакансий",
+    "focus": "Российская версия международного поиска",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/joobsi/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Krd-job.ru",
+    "category": "Регионы",
+    "focus": "Вакансии Краснодарского края на Jetworks",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/krd-job/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Mkap.ru",
+    "category": "Регионы",
+    "focus": "Работа в Мурманске и области",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/mkap/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Mnogo.work",
+    "category": "Общие",
+    "focus": "Поиск работы по уровню оплаты",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/mnogo-work/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Msk-jobs.ru",
+    "category": "Регионы",
+    "focus": "Московские вакансии на CZN-job.ru",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/msk-jobs/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Не сидится",
+    "category": "Переезд и вахта",
+    "focus": "Работа при переезде в другой город",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/nesiditsa/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Помогатель.ру",
+    "category": "Домашний персонал",
+    "focus": "Найм помощников для семьи и дома",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/pomogatel/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "PromoPoisk.com",
+    "category": "Общие",
+    "focus": "Поиск кандидатов по территории и задачам",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/promopoisk/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "R21.spb.ru",
+    "category": "Службы занятости",
+    "focus": "Служба занятости Санкт-Петербурга",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/r21-spb/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rabota-v-spb.ru",
+    "category": "Регионы",
+    "focus": "Петербургский раздел CZN-job.ru",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rabota-v-spb/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Работа 1777",
+    "category": "Регионы",
+    "focus": "Вакансии Ставрополя",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rabota-1777/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rabota.bvf.ru",
+    "category": "Регионы",
+    "focus": "Поиск персонала в Воронеже",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rabota-bvf/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rabota72.ru",
+    "category": "Регионы",
+    "focus": "Работа в Тюмени",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rabota72/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rabotagrad.ru",
+    "category": "Регионы",
+    "focus": "Найм сотрудников в Екатеринбурге",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rabotagrad/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "RabotuNaidu.ru",
+    "category": "Поиск вакансий",
+    "focus": "Подбор предложений по профессии",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/rabotunaidu/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Рахмат",
+    "category": "Общие",
+    "focus": "Подбор сотрудников из других стран",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rahmat/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Reg-inet.ru",
+    "category": "Общие",
+    "focus": "Вакансии на информационном портале",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/reg-inet/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Riane.ru",
+    "category": "Объявления",
+    "focus": "Раздел работы и резюме на доске объявлений",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/riane/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Rus-Work.com",
+    "category": "Поиск вакансий",
+    "focus": "Региональный поиск сотрудников",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/rus-work/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Турборабота",
+    "category": "Поиск вакансий",
+    "focus": "Предложения по городам России",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/turborabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "ВсеКастинги.ру",
+    "category": "Отрасли",
+    "focus": "Кастинги и подбор участников съёмок",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/vsekastingi/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "W-rabota.ru",
+    "category": "Поиск вакансий",
+    "focus": "Поиск по населённым пунктам",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/w-rabota/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Пикабу Работа",
+    "category": "Общие",
+    "focus": "Объявления в сервисе работы Пикабу",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/pikabu/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Хабр Карьера",
+    "category": "IT и digital",
+    "focus": "Найм разработчиков и IT-команд",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/habr-career/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Changellenge",
+    "category": "Начало карьеры",
+    "focus": "Стажировки и вакансии для студентов",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/changellenge/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "DriveJob",
+    "category": "Отрасли",
+    "focus": "Поиск водителей",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/drivejob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "eVahta",
+    "category": "Переезд и вахта",
+    "focus": "Работа вахтовым методом",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/evahta/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Freten",
+    "category": "IT и digital",
+    "focus": "Маркетинг, реклама и проектные задачи",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/freten/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "getmatch",
+    "category": "IT и digital",
+    "focus": "Поиск специалистов технологических компаний",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/getmatch/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "HireHi",
+    "category": "IT и digital",
+    "focus": "Поиск IT-специалистов по навыкам",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/hirehi/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "InGameJob",
+    "category": "IT и digital",
+    "focus": "Вакансии в игровой индустрии",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/ingamejob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobRadar",
+    "category": "IT и digital",
+    "focus": "Агрегатор вакансий в IT",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/jobradar/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobRocket",
+    "category": "IT и digital",
+    "focus": "Публикация вакансий в сфере технологий",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/jobrocket/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "JobsWave",
+    "category": "IT и digital",
+    "focus": "IT-вакансии с карьерных сайтов",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/jobswave/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "LinkedIn",
+    "category": "Общие",
+    "focus": "Международный поиск специалистов",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/linkedin/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "MediHost",
+    "category": "Отрасли",
+    "focus": "Медицинский персонал и вакансии клиник",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/medihost/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "RT Вахта",
+    "category": "Переезд и вахта",
+    "focus": "Подбор персонала на вахтовые объекты",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rtvahta/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Workaem",
+    "category": "IT и digital",
+    "focus": "Технические и digital-вакансии",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/workaem/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Вакандия",
+    "category": "IT и digital",
+    "focus": "Поиск работы в IT",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/vakandia/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Вахта.ру",
+    "category": "Переезд и вахта",
+    "focus": "Вахта и подработка в регионах",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/vahta/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Диджитал Паб",
+    "category": "IT и digital",
+    "focus": "Маркетинг, дизайн и социальные сети",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/digital-pub/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Моя смена",
+    "category": "Отрасли",
+    "focus": "Смены в кафе, ресторанах и гостиницах",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/moya-smena/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Просто Вахта",
+    "category": "Переезд и вахта",
+    "focus": "Вакансии с проживанием и вахтовым графиком",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/prostovakhta/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Работодром",
+    "category": "IT и digital",
+    "focus": "Вакансии для digital-специалистов",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/rabotodrom/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Workspace",
+    "category": "IT и digital",
+    "focus": "Подбор сотрудников для digital-агентств",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/workspace/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "LookingForJob.ru",
+    "category": "Общие",
+    "focus": "Поиск сотрудников и публикация вакансий",
+    "label": "Работодателям",
+    "source": "https://jobers.ru/ploshchadki/lookingforjob/",
+    "checked": "2026-12-24"
+  },
+  {
+    "name": "Authentic Jobs",
+    "category": "IT и digital",
+    "focus": "Международные вакансии в дизайне и разработке",
+    "label": "Вакансии",
+    "source": "https://jobers.ru/ploshchadki/authentic-jobs/",
+    "checked": "2026-12-24"
+  }
+]
